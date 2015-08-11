@@ -12,6 +12,8 @@ var myBot = new Discord.Client();
 myBot.login("hello@example.com", "password1");
 
 myBot.on("message", function(message) {
-    if(message.content.trim() === "ping") this.sendMessage(message.channel, "pong");
+    if(message.content.trim() === "ping") {
+        this.sendMessage(message.channel, "pong");
+    }
 });
 ```
