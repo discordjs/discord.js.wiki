@@ -3,7 +3,7 @@ To get discord.js, go to your project's directory and run `npm install --save di
 
 ---
 
-#### Making a simple ping-pong and presence bot
+#### Making a simple ping-pong bot
 Currently, you can't login with anonymous accounts, so you'll need to register an account with discord and then use that.
 ```js
 var Discord = require("discord.js");
@@ -21,11 +21,6 @@ myBot.on("ready", function(){
 
 myBot.on("disconnected", function(){
     console.log("Disconnected :(");
-});
-
-myBot.on("presence", function(user, status, server) {
-    //status is either "online, offline or idle"
-    this.sendMessage(server.getDefaultChannel(), user.mention() + " is " + status+"!");
 });
 
 myBot.on("message", function(message){
