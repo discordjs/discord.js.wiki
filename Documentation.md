@@ -63,7 +63,7 @@ Called when the connection went fine and all the [servers](#server) the bot has 
 ####message([message](#message))
 Called when a [message](#message) is received from a [channel](#channel).
 
-####presence([user](#user), status, [server](#server))
+####presence([user](#user-1), status, [server](#server))
 Called when a user either goes offline, online or idle on a [server](#server).
 
 ---
@@ -114,7 +114,7 @@ The name of the Server
 The ID of the Server
 
 ####Server.members
-A [list](#list) containing [members](#user) of the Server; List<User>.
+A [list](#list) containing [members](#user-1) of the Server; List<User>.
 
 ####Server.channels
 A [list](#list) containing [channels](#channel) of the Server; List<Channel>.
@@ -177,7 +177,7 @@ Used to test whether a user is equal to another user.
 The UNIX timestamp of when the message was sent.
 
 ####Message.author
-The [User](#user) who sent the message.
+The [User](#user-1) who sent the message.
 
 ####Message.content
 The message itself.
@@ -189,7 +189,7 @@ The [channel](#channel) in which the message was sent.
 The ID of the message.
 
 ####Message.mentions
-A [list](#list) containing the mentioned [users](#user) of a message.
+A [list](#list) containing the mentioned [users](#user-1) of a message.
 
-####Message.isMentioned([user](#user))
+####Message.isMentioned([user](#user-1))
 A function which tells you whether a user is mentioned in a message.
