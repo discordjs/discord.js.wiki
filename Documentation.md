@@ -60,9 +60,6 @@ Called when a user either goes offline, online or idle on a server.
 ###`List`
 > The List class was made to simplify the storage and manipulation of servers, channels and messages. It makes sorting and filtering much easier, and much like a Java Set, it contains no duplicates. It filters out duplicates based on a _discriminant_, which is a property of each item put into the list - this should be unique. It expects all items to be of the same type. To get the array form of any List, just do `list.contents`. There is currently no need for developers to create a List class, but it's necessary to know how to manipulate one!
 
-####new Discord.List(discriminator)
-Creates a new List which can detect duplicates based on the discriminator. For example, in the Server class, channels are discriminated based on `id`, a unique property of all Channels.
-
 ####List.add(element)
 Attempts to add the element to the list. Element may be an array or a single object. If there are any duplicates found when adding, the item will not be added.
 
@@ -137,7 +134,7 @@ Used to test whether a channel is equal to another channel class.
 ---
 
 ###`User`
-> The User class contains the metadata of a Discord channel. There is currently no need for developers to create a Server class, but it's necessary to know how to manipulate one!
+> The User class contains the metadata of a Discord channel. There is currently no need for developers to create a User class, but it's necessary to know how to manipulate one!
 
 ####User.username
 The User's username.
@@ -156,3 +153,29 @@ Returns a string that, when inserted into a message, will mention this specific 
 
 ####User.equals(otherUser)
 Used to test whether a user is equal to another user.
+
+---
+
+###`Message`
+> The Message class contains the metadata of received messages. There is currently no need for developers to create a Message class, but it's necessary to know how to manipulate one!
+
+####Message.time
+The UNIX timestamp of when the message was sent.
+
+####Message.author
+The User who sent the message.
+
+####Message.content
+The message itself.
+
+####Message.channel
+The channel in which the message was sent.
+
+####Message.id
+The ID of the message.
+
+####Message.mentions
+A list containing the mentioned users of a message.
+
+####Message.isMentioned(user)
+A function which tells you whether a user is mentioned in a message.
