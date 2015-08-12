@@ -58,7 +58,7 @@ Called when a user either goes offline, online or idle on a server.
 ---
 
 ###`List`
-> The List class was made to simplify the storage and manipulation of servers, channels and messages. It makes sorting and filtering much easier, and much like a Java Set, it contains no duplicates. It filters out duplicates based on a _discriminant_, which is a property of each item put into the list - this should be unique. It expects all items to be of the same type. To get the array form of any List, just do `list.contents`.
+> The List class was made to simplify the storage and manipulation of servers, channels and messages. It makes sorting and filtering much easier, and much like a Java Set, it contains no duplicates. It filters out duplicates based on a _discriminant_, which is a property of each item put into the list - this should be unique. It expects all items to be of the same type. To get the array form of any List, just do `list.contents`. There is currently no need for developers to create a List class, but it's necessary to know how to manipulate one!
 
 ####new Discord.List(discriminator)
 Creates a new List which can detect duplicates based on the discriminator. For example, in the Server class, channels are discriminated based on `id`, a unique property of all Channels.
@@ -84,3 +84,52 @@ Used to find elements in a list that match a certain criteria. For example, `ser
 To get only a single element, set `onlyOne` to true and a single element will be returned, regardless if there are more elements that match the criteria. If no elements are found, `false` will be returned.
 
 If no elements are found and `onlyOne` is false, an empty array will be returned.
+
+---
+
+###`Server`
+> The Server class contains information about a Server and stores Channels that are part of it. There is currently no need for developers to create a Server class, but it's necessary to know how to manipulate one!
+
+####Server.region
+The region which the server is based in
+
+####Server.ownerID
+The User ID of the user who owns the server, in upcoming changes this will just become a User.
+
+####Server.name
+The name of the Server
+
+####Server.id
+The ID of the Server
+
+####Server.members
+A list containing members of the Server; List<User>.
+
+####Server.channels
+A list containing channels of the Server; List<Channel>.
+
+####Server.getDefaultChannel()
+Returns the `#general` Channel of the Server.
+
+---
+
+###`Channel`
+> The Channel class contains metadata of a Channel. There is currently no need for developers to create a Server class, but it's necessary to know how to manipulate one!
+
+####Channel.name
+Name of the Channel.
+
+####Channel.server
+The server that the Channel belongs to.
+
+####Channel.type
+The type of the Channel; either `text` or `voice`.
+
+####Channel.id
+The ID of the Channel.
+
+####Channel.isPrivate
+Whether the Channel is private or not; useful when trying to find out if a channel is a PM or not.
+
+####Channel.equals(otherChannel)
+Used to test whether a channel is equal to another channel class.
