@@ -56,3 +56,31 @@ Called when a message is received from a channel.
 Called when a user either goes offline, online or idle on a server.
 
 ---
+
+###`List`
+> The List class was made to simplify the storage and manipulation of servers, channels and messages. It makes sorting and filtering much easier, and much like a Java Set, it contains no duplicates. It filters out duplicates based on a _discriminant_, which is a property of each item put into the list - this should be unique. It expects all items to be of the same type. To get the array form of any List, just do `list.contents`.
+
+####new Discord.List(discriminator)
+Creates a new List which can detect duplicates based on the discriminator. For example, in the Server class, channels are discriminated based on `id`, a unique property of all Channels.
+
+####List.add(element)
+Attempts to add the element to the list. Element may be an array or a single object. If there are any duplicates found when adding, the item will not be added.
+
+####List.length()
+Returns the length of the list.
+
+####List.removeIndex(index)
+Removes an item at a given index in the list.
+
+####List.removeElement(element)
+Removes an element from the list
+
+####List.concatSublists(whereList, discriminator)
+Should only be used if a list contains elements that contains lists, and you want to make a list containing all of the elements' lists. For example, `serverList.concatSublists("channels", "id");` is used to create a list composed of all a discord's clients known channels, discriminating based on their ID.
+
+####List.filter(key, value, onlyOne)
+Used to find elements in a list that match a certain criteria. For example, `serverList.filter("name", "server")` will return an array of all servers the bot knows that are called `Satoshi`. `"name"` is a property of all children in a list, in the case of serverList, all servers have the property "name".
+
+To get only a single element, set `onlyOne` to true and a single element will be returned, regardless if there are more elements that match the criteria. If no elements are found, `false` will be returned.
+
+If no elements are found and `onlyOne` is false, an empty array will be returned.
