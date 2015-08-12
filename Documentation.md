@@ -7,8 +7,19 @@ Logs the client into Discord. At this moment in time, anonymous logins are not s
 ####logout( )
 Logs the client out of Discord if it is already signed in.
 
-####sendMessage([channel](#channel), [message](#message), [callback])
-Sends a message to the specified channel. Once the message has been sent back to the client confirming it, `callback(message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
+####sendMessage([channel](#channel), message, [callback], [mentions], [options])
+Sends a message to the specified channel (The message variable in this instance is a String). Once the message has been sent back to the client confirming it, `callback(message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
+
+The mentions variable is not necessary, but if user-defined it should be either `false`, to tell Discord that no-one should be alerted they were mentioned, regardless of whether they are mentioned in the message, `true` (default) if you want discord.js to work like Discord - if you mention them in a message, they'll know about it, or a custom Array of Users. If a custom array of Users is used, regardless of whether a user is actually mentioned in a message, those in the array will be notified they were mentioned. This is useful if you want to push specific messages to a user without embedding a mention into your message. If this all confuses you, leave mentions blank or true.
+
+The options variable is an Object:
+```js
+{
+    selfDestruct : false (default)
+}
+```
+
+If self destruct is set to a number, the message sent will automatically delete after `selfDestruct` ms.
 
 ####deleteMessage([message](#message))
 Deletes the specified message. The channel is not necessary as it can be obtained from the message itself.
@@ -81,6 +92,9 @@ Used to find elements in a list that match a certain criteria. For example, `ser
 To get only a single element, set `onlyOne` to true and a single element will be returned, regardless if there are more elements that match the criteria. If no elements are found, `false` will be returned.
 
 If no elements are found and `onlyOne` is false, an empty array will be returned.
+
+###List.deepFilter(keys, value, onlyOne)
+Similar to filter, but designed to filter data with nested keys. For example, to get all messages by the user `John` in a list of messages, `list.deepFilter( ["author", "username"], "John" )` would be required as User classes have their usernames within an author.
 
 ---
 
