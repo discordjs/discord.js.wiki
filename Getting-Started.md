@@ -3,8 +3,8 @@ To get discord.js, go to your project's directory and run `npm install --save di
 
 ---
 
-#### Making a simple ping-pong bot
-Currently, you can't login with anonymous accounts, so you'll need to register an account with discord and then use that.
+#### A simple ping-pong bot
+This bot replies to every "ping" message with "pong". You will have to replace the email and password with your own in order for the bot to work.
 ```js
 var Discord = require("discord.js");
 var myBot = new Discord.Client();
