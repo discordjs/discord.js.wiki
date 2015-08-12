@@ -133,3 +133,26 @@ Whether the Channel is private or not; useful when trying to find out if a chann
 
 ####Channel.equals(otherChannel)
 Used to test whether a channel is equal to another channel class.
+
+---
+
+###`User`
+> The User class contains the metadata of a Discord channel. There is currently no need for developers to create a Server class, but it's necessary to know how to manipulate one!
+
+####User.username
+The User's username.
+
+####User.id
+The ID used by Discord to uniquely identify the User.
+
+####User.discriminator
+Internal attribute used by Discord.
+
+####User.avatar
+The ID of the avatar used by the User. The URL can be constructed from the user ID and the avatar ID as follows: https://discordapp.com/api/users/<user.id>/avatars/<user.avatar>.jpg
+
+####User.mention()
+Returns a string that, when inserted into a message, will mention this specific user.
+
+####User.equals(otherUser)
+Used to test whether a user is equal to another user.
