@@ -49,10 +49,10 @@ Called when there is a failure to log in or if the WebSocket connection was term
 ####ready()
 Called when the connection went fine and all the [servers](#server) the bot has access to were indexed and cached.
 
-####message(message)
+####message([message](#message))
 Called when a [message](#message) is received from a [channel](#channel).
 
-####presence(user, status, server)
+####presence([user](#user), status, [server](#server))
 Called when a user either goes offline, online or idle on a [server](#server).
 
 ---
