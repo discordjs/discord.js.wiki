@@ -14,7 +14,7 @@ Sends a message to the specified channel. Once the message has been sent back to
 Deletes the specified message. The channel is not necessary as it can be obtained from the message itself.
 
 ####getChannelLogs(channel, amount, callback)
-Queries Discord to get the logs for a channel with a limit of `amount` messages. You can get a channel's entire chat history by setting the amount to a high number. The returned logs do not show deleted messages. When the logs are received, `callback(List<messages>)` is called. In this case, a List is used instead of an Array for ease of filtering. If you would like to get the raw array, you can just do `list.contents`.
+Queries Discord to get the logs for a channel with a limit of `amount` messages. You can get a channel's entire chat history by setting the amount to a high number. The returned logs do not show deleted messages. When the logs are received, `callback(List<messages>)` is called. In this case, a [List](#list) is used instead of an Array for ease of filtering. If you would like to get the raw array, you can just do `list.contents`.
 
 ####sendPacket(JSONObject)
 Sends the JSON-stringified `JSONObject` to the Discord WebSocket Hub. Although this is mainly used internally, it can be useful to some developers. Please note that if bad packets are sent and are not recognised by Discord, the connection will be terminated.
