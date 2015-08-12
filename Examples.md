@@ -1,5 +1,7 @@
 ######Example usages of discord.js features:
 
+####These examples are also available [here](https://github.com/hydrabolt/discord.js/tree/master/examples).
+
 ####Ping Pong Bot
 ```js
 var Discord = require("discord.js");
