@@ -100,10 +100,10 @@ The name of the Server
 The ID of the Server
 
 ####Server.members
-A list containing members of the Server; List<User>.
+A [list](#list) containing [members](#user) of the Server; List<User>.
 
 ####Server.channels
-A list containing channels of the Server; List<Channel>.
+A [list](#list) containing [channels](#channel) of the Server; List<Channel>.
 
 ####Server.getDefaultChannel()
 Returns the `#general` Channel of the Server.
@@ -117,7 +117,7 @@ Returns the `#general` Channel of the Server.
 Name of the Channel.
 
 ####Channel.server
-The server that the Channel belongs to.
+The [server](#server) that the Channel belongs to.
 
 ####Channel.type
 The type of the Channel; either `text` or `voice`.
@@ -163,19 +163,19 @@ Used to test whether a user is equal to another user.
 The UNIX timestamp of when the message was sent.
 
 ####Message.author
-The User who sent the message.
+The [User](#user) who sent the message.
 
 ####Message.content
 The message itself.
 
 ####Message.channel
-The channel in which the message was sent.
+The [channel](#channel) in which the message was sent.
 
 ####Message.id
 The ID of the message.
 
 ####Message.mentions
-A list containing the mentioned users of a message.
+A [list](#list) containing the mentioned [users](#user) of a message.
 
-####Message.isMentioned(user)
+####Message.isMentioned([user](#user))
 A function which tells you whether a user is mentioned in a message.
