@@ -7,13 +7,13 @@ Logs the client into Discord. At this moment in time, anonymous logins are not s
 ####logout( )
 Logs the client out of Discord if it is already signed in.
 
-####sendMessage(channel, [message](#message), [callback])
+####sendMessage([channel](#channel), [message](#message), [callback])
 Sends a message to the specified channel. Once the message has been sent back to the client confirming it, `callback(message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
 
 ####deleteMessage([message](#message))
 Deletes the specified message. The channel is not necessary as it can be obtained from the message itself.
 
-####getChannelLogs(channel, amount, callback)
+####getChannelLogs([channel](#channel), amount, callback)
 Queries Discord to get the logs for a channel with a limit of `amount` messages. You can get a channel's entire chat history by setting the amount to a high number. The returned logs do not show deleted messages. When the logs are received, `callback(List<[messages](#message)>)` is called. In this case, a **[List](#list)** is used instead of an Array for ease of filtering. If you would like to get the raw array, you can just do `list.contents`. **[See List](#list)**
 
 ####sendPacket(JSONObject)
