@@ -103,7 +103,18 @@ To get only a single element, set `onlyOne` to true and a single element will be
 If no elements are found and `onlyOne` is false, an empty array will be returned.
 
 ###List.deepFilter(keys, value, onlyOne)
-Similar to filter, but designed to filter data with nested keys. For example, let's say there was a List object containing many Server objects. If we wanted to 
+Similar to filter, but designed to filter data with nested keys. For example, let's say we had a List containing objects similar to:
+```js
+{
+    type : "object",
+    properties : {
+        colour : "red",
+        size : "large"
+    }
+}
+```
+
+If we wanted to get objects which had a `colour` of `red`, we couldn't use filter because these properties are trapped in `properties`. Instead we can use deepFilter to do this: `myList.deepFilter(["properties", "colour"], "red")` to return all Objects that were red.
 
 ---
 
