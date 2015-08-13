@@ -66,6 +66,20 @@ Called when a [message](#message) is received from a [channel](#channel).
 ####presence([user](#user-1), status, [server](#server))
 Called when a user either goes offline, online or idle on a [server](#server).
 
+####raw(websocketMessage)
+Called whenever a message is received from the WebSocket. It contains a raw websocket message, so the actual data is located in `websocketMessage.data`.
+
+####serverDelete(server)
+Called whenever a server is deleted.
+
+####channelDelete(channel)
+Called whenever a channel is deleted.
+
+####serverJoin(server)
+Called whenever the client joins a server
+
+####channelCreate(channel)
+Called when a new channel is created. To find out what server it was created in, just do `channel.server`.
 ---
 
 ###`List`
