@@ -84,7 +84,21 @@ Removes an item at a given index in the list.
 Removes an element from the list
 
 ####List.concatSublists(whereList, discriminator)
-Should only be used if a list contains elements that contains lists, and you want to make a list containing all of the elements' lists. For example, `serverList.concatSublists("channels", "id");` is used to create a list composed of all a discord's clients known channels, discriminating based on their ID.
+Used to join Lists inside a List together. For example, let's say we had a List containing objects that followed a similar structure to:
+
+```js
+{
+    className : "Blue Class",
+    pupils : List{ //pupils is just a List containing the following elements:
+        Pupil,
+        Pupil
+    }
+}
+```
+
+Our List would contain many of these objects, and each object would have an List of pupils. If we want to get all the pupils of all the objects, we can do this by merging the pupils List together like so:
+
+`myList.concatSublists("pupils", "id")`. This would return a List of all our pupils, and we would test to see if there were any duplicate pupils using the `id` discriminator (i.e. if `pupil.id` was the same as another `pupil.id` it wouldn't be added).
 
 ####List.filter(key, value, onlyOne)
 Used to find elements in a List that have values that match the given ones. For example, if you had a List containing objects that had a `colour` value, e.g.
