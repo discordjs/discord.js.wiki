@@ -8,7 +8,7 @@ Logs the client into Discord. At this moment in time, anonymous logins are not s
 Logs the client out of Discord if it is already signed in.
 
 ####sendMessage([channel](#channel), message, [callback], [mentions], [options])
-Sends a message to the specified channel (The message variable in this instance is a String). Once the message has been sent back to the client confirming it, `callback(message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
+Sends a message to the specified channel (The message variable in this instance is a String). Once the message has been sent back to the client confirming it, `callback(error, message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
 
 The mentions variable is not necessary, but if user-defined it should be either `false`, to tell Discord that no-one should be alerted they were mentioned, regardless of whether they are mentioned in the message, `true` (default) if you want discord.js to work like Discord - if you mention them in a message, they'll know about it, or a custom Array of Users. If a custom array of Users is used, regardless of whether a user is actually mentioned in a message, those in the array will be notified they were mentioned. This is useful if you want to push specific messages to a user without embedding a mention into your message. If this all confuses you, leave mentions blank or true.
 
