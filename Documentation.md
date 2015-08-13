@@ -87,14 +87,23 @@ Removes an element from the list
 Should only be used if a list contains elements that contains lists, and you want to make a list containing all of the elements' lists. For example, `serverList.concatSublists("channels", "id");` is used to create a list composed of all a discord's clients known channels, discriminating based on their ID.
 
 ####List.filter(key, value, onlyOne)
-Used to find elements in a list that match a certain criteria. For example, `serverList.filter("name", "server")` will return an array of all servers the bot knows that are called `Satoshi`. `"name"` is a property of all children in a list, in the case of serverList, all servers have the property "name".
+Used to find elements in a List that have values that match the given ones. For example, if you had a List containing objects that had a `colour` value, e.g.
+
+```js
+{
+    type : "car",
+    colour : "red"
+}
+```
+
+If the List contained many objects similar to those above, you could filter based on colour - e.g. `myList.filter("colour", "red")` to return an Array containing objects that had their `colour` as `red`.
 
 To get only a single element, set `onlyOne` to true and a single element will be returned, regardless if there are more elements that match the criteria. If no elements are found, `false` will be returned.
 
 If no elements are found and `onlyOne` is false, an empty array will be returned.
 
 ###List.deepFilter(keys, value, onlyOne)
-Similar to filter, but designed to filter data with nested keys. For example, to get all messages by the user `John` in a list of messages, `list.deepFilter( ["author", "username"], "John" )` would be required as User classes have their usernames within an author.
+Similar to filter, but designed to filter data with nested keys. For example, let's say there was a List object containing many Server objects. If we wanted to 
 
 ---
 
