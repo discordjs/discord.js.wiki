@@ -8,7 +8,7 @@ Logs the client into Discord. At this moment in time, anonymous logins are not s
 Logs the client out of Discord if it is already signed in.
 
 ####sendMessage([channel](#channel), message, [callback], [mentions], [options])
-Sends a message to the specified channel (The message variable in this instance is a String). Once the message has been sent back to the client confirming it, `callback(error, message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
+Sends a message to the specified channel (The message variable in this instance is a String or Array). Once the message has been sent back to the client confirming it, `callback(error, message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
 
 The mentions variable is not necessary, but if user-defined it should be either `false`, to tell Discord that no-one should be alerted they were mentioned, regardless of whether they are mentioned in the message, `true` (default) if you want discord.js to work like Discord - if you mention them in a message, they'll know about it, or a custom Array of Users. If a custom array of Users is used, regardless of whether a user is actually mentioned in a message, those in the array will be notified they were mentioned. This is useful if you want to push specific messages to a user without embedding a mention into your message. If this all confuses you, leave mentions blank or true.
 
@@ -21,11 +21,14 @@ The options variable is an Object:
 
 If self destruct is set to a number, the message sent will automatically delete after `selfDestruct` ms.
 
-####deleteMessage([message](#message))
-Deletes the specified message. The channel is not necessary as it can be obtained from the message itself.
+####deleteMessage([message](#message), [callback])
+Deletes the specified message. The channel is not necessary as it can be obtained from the message itself. Callback takes `error, message`.
+
+####reply(messageToReplyTo, messageToSend)
+Takes `messageToReplyTo` as a previously received message, and `messageToSend` is either an Array or a String. Works similar to `sendMessage()`, but appends a mention of the author of `messageToReplyTo` before `messageToSend`.
 
 ####getChannelLogs([channel](#channel), amount, callback)
-Queries Discord to get the logs for a channel with a limit of `amount` messages. You can get a channel's entire chat history by setting the amount to a high number. The returned logs do not show deleted messages. When the logs are received, `callback(List<[messages](#message)>)` is called. In this case, a **[List](#list)** is used instead of an Array for ease of filtering. If you would like to get the raw array, you can just do `list.contents`. **[See List](#list)**
+Queries Discord to get the logs for a channel with a limit of `amount` messages. You can get a channel's entire chat history by setting the amount to a high number. The returned logs do not show deleted messages. When the logs are received, `callback(error, List<[messages](#message)>)` is called. In this case, a **[List](#list)** is used instead of an Array for ease of filtering. If you would like to get the raw array, you can just do `list.contents`. **[See List](#list)**
 
 ####sendPacket(JSONObject)
 Sends the JSON-stringified `JSONObject` to the Discord WebSocket Hub. Although this is mainly used internally, it can be useful to some developers. Please note that if bad packets are sent and are not recognised by Discord, the connection will be terminated.
