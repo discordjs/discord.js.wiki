@@ -7,6 +7,9 @@ Logs the client into Discord. At this moment in time, anonymous logins are not s
 ####logout( )
 Logs the client out of Discord if it is already signed in.
 
+####setUsername(new_name, [callback])
+Allows you to change your username.
+
 ####sendMessage([channel](#channel), message, [callback], [mentions], [options])
 Sends a message to the specified channel (The message variable in this instance is a String or Array). Once the message has been sent back to the client confirming it, `callback(error, message)` is called. This is useful to check if the message has actually been sent, and also allows you to delete the message after it has been sent.
 
