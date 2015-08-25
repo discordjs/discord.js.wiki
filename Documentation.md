@@ -192,3 +192,31 @@ Changes the username of the client.
 > `Number amount` - Defaults to 500. The amount of messages to be retrieved.
 >
 > `function callback(err, logs)` - A callback containing an Array<Message> representing the logs or an error if one occurred.
+
+#### getUser(key, value) : User
+> `String key` - A property of the user that will be used to get the specified user - e.g. `id` or `username`.
+>
+> `String value` - The value used to determine the correct user - e.g. `John` or `502034095032409`
+
+Gets a user based on a set of properties. E.g. `getUser("username", "John")` will return a User with the username John. If this fails, null will be returned.
+
+#### getChannel(key, value) : Channel/PMChannel
+> `String key` - A property of the channel that will be used to get the specified channel - e.g. `id` or `name`.
+>
+> `String value` - The value used to determine the correct channel - e.g. `art` or `502034095032409`
+
+Gets a channel based on a set of properties. E.g. `getChannel("id", 234523453643563)` will return a Channel with the ID 234523453643563. If a regular Channel is not found, it will try and look for a PMChannel with the specified values. If this fails, null will be returned.
+
+#### getPMChannel(key, value) : PMChannel
+> `String key` - A property of the channel that will be used to get the specified channel - e.g. `id` or `name`.
+>
+> `String value` - The value used to determine the correct channel - e.g. `art` or `502034095032409`
+
+Gets a PM channel based on a set of properties. E.g. `getChannel("id", 234523453643563)` will return a Channel with the ID 234523453643563. If this fails, null will be returned.
+
+#### getServer(key, value) : Server
+> `String key` - A property of the server that will be used to get the specified server - e.g. `id` or `name`.
+>
+> `String value` - The value used to determine the correct server - e.g. `discordserver` or `502034095032409`
+
+Gets a Server based on a set of properties. E.g. `getServer("id", 234523453643563)` will return a Server with the ID 234523453643563. If this fails, null will be returned.
