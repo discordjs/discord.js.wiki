@@ -93,3 +93,88 @@ Used to logout the client if it is logged in. If it is successful, the client's 
 > `function callback(error, Server)` - Callback containing a Server object representing the created server, or an error if it couldn't be created.
 
 Creates a server and passes it back to the client. Because of the way the current Discord API works, the callback is delayed until the WebSocket receives the event as the HTTP requests gives a partial Server, and some attributes are lacking.
+
+#### createChannel(server, channelName, channelType, [callback])
+> `Server/ID server` - The server which the channel should be created in.
+>
+> `String channelName` - The name of the channel to be created.
+>
+> `String channelType` - The type of the channel - either `voice` or `text`.
+>
+> `function callback(err, channel)` - A callback containing a Channel object representing the channel created or an error if it couldn't be created.
+
+Creates a channel in the specified server and passes it back to the client.
+
+#### leaveServer(server, [callback])
+> `Server/ID server` - The server that should be left/destroyed.
+>
+> `function callback(err)` - A callback containing an error (if any).
+
+Makes the Client leave a specified Server.
+
+#### createInvite(chanOrServer, options, [callback])
+> `Server/Channel/ID chanOrServer` - A channel or server which the invite should be generated for. If a server, this will be the #general channel.
+>
+> `Object options` - an Object containing the following values:
+> ```js
+options {
+    max_age : 0, //A number signifying the expiry time for the invite. 0 means infinite.
+    max_uses : 0, //A number signifying the amount of uses of the invite. 0 means infinite.
+    temporary : false, //boolean - whether users who use it are kicked unless promoted within 24h.
+    xkcd : false //boolean - whether the invite's URL should be human-readable
+}
+```
+>
+> `function callback(err, invite)` - A callback containing an Invite object representing the created invite or an error if it couldn't be created.
+
+Creates an invite for the specified channel or server.
+
+#### sendMessage(destination, message, [callback], [premessage])
+> `Server/Channel/Message/User/ID destination` - where the message should be sent. If a Server, the #general channel. If a message, the channel where the message was sent. If a User, the bot will send the message to the user.
+>
+> `Array/String message` - The message that should be sent. If an Array, it will be joined into a String with a new line between each element.
+>
+> `function callback(err, message)` - A callback containing a Message object representing the sent message, or an error if it failed.
+>
+> `String premessage` - A string to prepend to the message.
+
+Sends a message to the specified destination.
+
+#### updateMessage(message, content, [callback])
+> `Message message` - a message object of the message that should be updated.
+>
+> `Array/String message` - The content that the message should be updated with. If an Array, it will be joined into a String with a new line between each element.
+>
+> `function callback(err, message)` - A callback containing a Message object representing the updated message, or an error if it failed.
+
+#### deleteMessage(message, [timeout], [callback])
+> `Message message` - the message that should be deleted.
+>
+> `Number timeout` - The amount of time in milliseconds that should be waited before deleting the message. By default this is instant
+>
+> `function callback(err)` - A callback containing an error if any.
+
+Deletes a message if the bot has permissions.
+
+#### reply(destination, message, [callback])
+> `Message destination` - The message that the client should reply to.
+>
+> `Array/String message` - The actual message to send. If an Array, it will be joined into a String with a new line between each element.
+>
+> `function callback(err, message)` - A callback containing a Message object representing the sent object or an error if one occurred.
+
+Replies to a message. Basically identical to `sendMessage`, but it prepends `@user_who_sent_original_message, ` to the message. Useful for bots.
+
+#### setUsername(newName, [callback])
+> `String newName` - The name you want the Client to be called.
+>
+> `function callback(err)` - A callback containing an error if any.
+
+Changes the username of the client.
+
+#### getChannelLogs(channel, [amount=500], [callback])
+> `Channel/ID channel` - The channel that logs should be retrieved from`
+>
+> `Number amount` - Defaults to 500. The amount of messages to be retrieved.
+>
+> `function callback(err, logs)` - A callback containing an Array<Message> representing the logs or an error if one occurred.
