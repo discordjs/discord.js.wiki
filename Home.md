@@ -8,4 +8,4 @@ This module should be able to be browserified, so feel free to try and use it in
 
 Firstly, I haven't released it yet so :P. This is just preparation.
 
-With the new update, there have been some major internal changes, and whilst I've done my best to try and make the new API similar to the last one, there have been some changes. Check out the documentation to see why your code isn't working. Or, alternatively find **hydrabolt** in the (Discord Dev School)[https://discord.gg/0SKer4CyPiEI1PHb] and ask me there in a PM.
+With the new update, there have been some major internal changes, and whilst I've done my best to try and make the new API similar to the last one, there have been some changes. Check out the documentation to see why your code isn't working. Or, alternatively find **hydrabolt** in the [Discord Dev School](https://discord.gg/0SKer4CyPiEI1PHb) and ask me there in a PM.
