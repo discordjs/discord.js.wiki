@@ -68,4 +68,28 @@ Finally, the ECMAScript 6 rewrite may have broken some of your code from version
 #### messages
 `Array<Message>` An Array containing the Messages that the client has access to.
 
- 
+### `Methods`
+> Please be aware that all the following methods that take a callback can also take `.then()` and `.catch()` as described in the "things to note" section. All the methods return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) which allows you to do this.
+
+#### login(email, password, [callback])
+>`String email` - The email used to login the client
+>
+>`String password` - The password used to login the client
+>
+>`function callback(err, token)` - A callback that would give the token received or an error if one occurred.
+
+Used to login the client and initiate the websocket connection. To ensure that your events are registered, make sure you register them *before* calling login.
+
+#### logout([callback])
+>`function callback(err)`
+
+Used to logout the client if it is logged in. If it is successful, the client's state will be 4.
+
+#### createServer(name, region, [callback])
+> `String name` - The name of the server
+>
+> `String region` - The region of the server - e.g. `london`
+>
+> `function callback(error, Server)` - Callback containing a Server object representing the created server, or an error if it couldn't be created.
+
+Creates a server and passes it back to the client. Because of the way the current Discord API works, the callback is delayed until the WebSocket receives the event as the HTTP requests gives a partial Server, and some attributes are lacking.
