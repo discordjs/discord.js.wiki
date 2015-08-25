@@ -268,10 +268,14 @@ Gets a Server based on a set of properties. E.g. `getServer("id", 23452345364356
 ### `Methods`
 
 #### getChannel(key, value) : Channel
+
 Similar to [getChannel(key, value)](https://github.com/discord-js/discord.js/wiki/Documentation#getchannelkey-value--channelpmchannel) but relative to this Server.
 
 #### getMember(key, value) : User
+
 Similar to [getUser(key, value)](https://github.com/discord-js/discord.js/wiki/Documentation#getuserkey-value--user) but relative to this Server.
+
+---
 ---
 
 ## `Channel`
