@@ -1,4 +1,6 @@
-## Things to note:
+## Things to be aware of (read this first):
+
+**This documentation is not finished - it will be finished on 26/08/2016**
 
 Because of the ECMAScript 6 rewrite, discord.js also has support for the new [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) feature, designed for asynchronous calls. That means that instead of providing callbacks, you can use `.then()` and `.catch()` - although there is still support for callbacks. For example:
 
