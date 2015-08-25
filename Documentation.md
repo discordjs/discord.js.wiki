@@ -94,6 +94,13 @@ Used to logout the client if it is logged in. If it is successful, the client's 
 
 Creates a server and passes it back to the client. Because of the way the current Discord API works, the callback is delayed until the WebSocket receives the event as the HTTP requests gives a partial Server, and some attributes are lacking.
 
+#### joinServer(invite, [callback])
+> `Invite/String invite` - Either an Invite object or a String containing the invite code - at the moment URLs not supported.
+>
+> `function callback(err, server)` - A callback containing a Server object representing the joined server or an error if one occurred.
+
+Attempts to make the Client join a Server.
+
 #### createChannel(server, channelName, channelType, [callback])
 > `Server/ID server` - The server which the channel should be created in.
 >
@@ -111,6 +118,13 @@ Creates a channel in the specified server and passes it back to the client.
 > `function callback(err)` - A callback containing an error (if any).
 
 Makes the Client leave a specified Server.
+
+#### deleteChannel(channel, [callback])
+> `Channel/ID channel` - The channel to delete
+>
+> `function callback(err)` - A callback containing an error if any
+
+Deletes a channel if the Client has permission.
 
 #### createInvite(chanOrServer, options, [callback])
 > `Server/Channel/ID chanOrServer` - A channel or server which the invite should be generated for. If a server, this will be the #general channel.
