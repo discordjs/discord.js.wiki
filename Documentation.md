@@ -235,7 +235,7 @@ Gets a Server based on a set of properties. E.g. `getServer("id", 23452345364356
 #### client
 `Discord.Client` representing the Client that created the Server object.
 
-#### `region
+#### region
 `String` the region of the Server.
 
 #### name
@@ -265,6 +265,13 @@ Gets a Server based on a set of properties. E.g. `getServer("id", 23452345364356
 #### defaultChannel
 `Channel` The #general channel of a server.
 
+### `Methods`
+
+#### getChannel(key, value) : Channel
+Similar to [getChannel(key, value)](https://github.com/discord-js/discord.js/wiki/Documentation#getchannelkey-value--channelpmchannel) but relative to this Server.
+
+#### getMember(key, value) : User
+Similar to [getUser(key, value)](https://github.com/discord-js/discord.js/wiki/Documentation#getuserkey-value--user) but relative to this Server.
 ---
 
 ## `Channel`
