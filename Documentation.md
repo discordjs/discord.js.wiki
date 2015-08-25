@@ -228,42 +228,44 @@ Gets a Server based on a set of properties. E.g. `getServer("id", 23452345364356
 ---
 > Data Types are used as a sort of wrapper around Data. It makes using features of discord.js much easier and makes it much easier and consistent for you to. If you are receiving data from functions, don't assume you're going to get the JSON data of a data type, assume you're going to get an instance of a data type. I.e, if you're creating a server, don't expect to be given JSON of the created server, expect to get a Server object.
 
-## `Server`
+## Server
 
 ### `Attributes`
 
-#### `client`
+#### client
 `Discord.Client` representing the Client that created the Server object.
 
-#### `region`
+#### `region
 `String` the region of the Server.
 
-#### `name`
+#### name
 `String` the name of the Server
 
-#### `id`
+#### id
 `String/Number` the ID of the string
 
-#### `members`
+#### members
 `Array<User>` an array containing the members of the server
 
-#### `channels`
+#### channels
 `Array<Channel>` an array containing the channels of the server
 
-#### `owner`
+#### owner
 `User` the owner of the Server
 
-#### `iconURL`
+#### iconURL
 `String` an URL to the user's icon
 
-#### `afkTimeout`
+#### afkTimeout
 `Number` The timeout period in seconds at which a user would be put into an AFK channel if there is one.
 
-#### `afkChannel`
+#### afkChannel
 `Channel` The AFK channel of a server
 
-#### `defaultChannel`
+#### defaultChannel
 `Channel` The #general channel of a server.
+
+---
 
 ## `Channel`
 Todo Documentation.
