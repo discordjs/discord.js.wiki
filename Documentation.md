@@ -222,3 +222,26 @@ Gets a PM channel based on a set of properties. E.g. `getChannel("id", 234523453
 > `String value` - The value used to determine the correct server - e.g. `discordserver` or `502034095032409`
 
 Gets a Server based on a set of properties. E.g. `getServer("id", 234523453643563)` will return a Server with the ID 234523453643563. If this fails, null will be returned.
+
+---
+# Data Types
+---
+> Data Types are used as a sort of wrapper around Data. It makes using features of discord.js much easier and makes it much easier and consistent for you to. If you are receiving data from functions, don't assume you're going to get the JSON data of a data type, assume you're going to get an instance of a data type. I.e, if you're creating a server, don't expect to be given JSON of the created server, expect to get a Server object.
+
+## `Server`
+Todo Documentation.
+
+## `Channel`
+Todo Documentation.
+
+## `PMChannel`
+Todo Documentation.
+
+## `User`
+Todo Documentation.
+
+## `Message`
+Todo Documentation.
+
+## `Invite`
+Todo Documentation.
