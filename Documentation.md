@@ -33,7 +33,7 @@ Finally, the ECMAScript 6 rewrite may have broken some of your code from version
 # **Documentation**
 ---
 
-
+### [Discord.Client()](https://github.com/discord-js/discord.js/wiki/Documentation---Discord.Client())
 ---
 # Data Types
 ---
