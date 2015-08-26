@@ -1,5 +1,31 @@
-## `new Discord.Client()`
-> The Discord Client is a class that should be instantiated when starting with discord.js. It is where all the "action" occurs and contains all the methods required to actually make your application function.
+---
+### [< Documentation](https://github.com/discord-js/discord.js/wiki/Documentation)
+
+---
+
+# `Discord.Client`
+The Discord Client is a class that should be instantiated when starting with discord.js. It is where all the "action" occurs and contains all the methods required to actually make your application function.
+
+---
+
+<a name="abcd">ha</a>
+
+### Attributes
+| Type | Attribute |
+|---|---|
+| Object | [**`options`**](#options) |
+| Number | [**`state`**](#state) |
+| User | [**`user`**](#user) |
+| Number | [**`uptime`**](#user) |
+| Boolean | [**`ready`**](#ready) |
+
+[**`token`**](#token)
+
+[**`state`**](#state)
+
+[**`user`**](#uptime)
+
+
 
 ### `Attributes`
 
