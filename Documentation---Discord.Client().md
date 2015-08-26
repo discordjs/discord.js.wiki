@@ -8,8 +8,6 @@ The Discord Client is a class that should be instantiated when starting with dis
 
 ---
 
-<a name="abcd">ha</a>
-
 ### Attributes
 | Type | Attribute |
 |---|---|
