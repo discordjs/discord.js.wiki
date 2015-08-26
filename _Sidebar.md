@@ -2,7 +2,7 @@
 
 #### **[Index](https://github.com/discord-js/discord.js/wiki)**
 
-#### **[Getting Start](https://github.com/discord-js/discord.js/wiki/Getting-Started)**
+#### **[Getting Started](https://github.com/discord-js/discord.js/wiki/Getting-Started)**
 
 #### **[Examples](https://github.com/discord-js/discord.js/wiki/Examples)**
 
