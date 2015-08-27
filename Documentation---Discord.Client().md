@@ -21,8 +21,25 @@ The Discord Client is a class that should be instantiated when starting with dis
 * [PMChannels](#PMChannels)
 * [messages](#messages)
 
-### Methods
+### Functions
 * [login](#method-login)
+* [logout](#method-logout)
+* [createServer](#method-createserver)
+* [joinServer](#method-joinserver)
+* [leaveServer](#method-leaveserver)
+* [createChannel](#method-createchannel)
+* [deleteChannel](#method-deletechannel)
+* [createInvite](#method-createinvite)
+* [sendMessage](#method-sendmessage)
+* [deleteMessage](#method-deletemessage)
+* [updateMessage](#method-updatemessage)
+* [reply](#method-reply)
+* [setUsername](#method-setusername)
+* [getChannelLogs](#method-getchannellogs)
+* [getUser](#method-getuser)
+* [getChannel](#method-getchannel)
+* [getPMChannel](#method-getpmchannel)
+* [getServer](#method-getserver)
 
 ---
 
