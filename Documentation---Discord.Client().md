@@ -45,6 +45,7 @@ The Discord Client is a class that should be instantiated when starting with dis
 
 #### Messages
 * [sendMessage](#method-sendmessage)
+* [sendFile](#method-sendfile)
 * [deleteMessage](#method-deletemessage)
 * [updateMessage](#method-updatemessage)
 * [reply](#method-reply)
@@ -201,6 +202,16 @@ Creates an invite for the specified channel or server.
 > `String premessage` - A string to prepend to the message.
 
 Sends a message to the specified destination.
+
+<a name="method-sendfile"></a>
+#### sendFile(destination, file, fileName, [callback])
+> `Server/Channel/Message/User/ID destination` - where the file should be sent. If a Server, the #general channel. If a message, the channel where the message was sent. If a User, the bot will send the file to the user.
+>
+> `Blob / File / Stream / String file` - The file to be sent. If a String, a read stream will be opened for the file at that location.
+>
+> `String fileName` - The name of the file, used to determine what type of file it is.
+>
+> `function callback(err, message)` - A callback containing a Message object representing the sent file, or an error if it failed.
 
 <a name="method-updatemessage"></a>
 #### updateMessage(message, content, [callback])
