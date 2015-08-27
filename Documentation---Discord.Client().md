@@ -69,11 +69,13 @@ The Discord Client is a class that should be instantiated when starting with dis
 
 Used to login the client and initiate the websocket connection. To ensure that your events are registered, make sure you register them *before* calling login.
 
+<a name="method-logout"></a>
 #### logout([callback])
 >`function callback(err)`
 
 Used to logout the client if it is logged in. If it is successful, the client's state will be 4.
 
+<a name="method-createserver"></a>
 #### createServer(name, region, [callback])
 > `String name` - The name of the server
 >
@@ -83,6 +85,7 @@ Used to logout the client if it is logged in. If it is successful, the client's 
 
 Creates a server and passes it back to the client. Because of the way the current Discord API works, the callback is delayed until the WebSocket receives the event as the HTTP requests gives a partial Server, and some attributes are lacking.
 
+<a name="method-joinserver"></a>
 #### joinServer(invite, [callback])
 > `Invite/String invite` - Either an Invite object or a String containing the invite code - at the moment URLs not supported.
 >
@@ -90,6 +93,7 @@ Creates a server and passes it back to the client. Because of the way the curren
 
 Attempts to make the Client join a Server.
 
+<a name="method-createchannel"></a>
 #### createChannel(server, channelName, channelType, [callback])
 > `Server/ID server` - The server which the channel should be created in.
 >
@@ -101,6 +105,7 @@ Attempts to make the Client join a Server.
 
 Creates a channel in the specified server and passes it back to the client.
 
+<a name="method-leaveserver"></a>
 #### leaveServer(server, [callback])
 > `Server/ID server` - The server that should be left/destroyed.
 >
@@ -108,6 +113,7 @@ Creates a channel in the specified server and passes it back to the client.
 
 Makes the Client leave a specified Server.
 
+<a name="method-deletechannel"></a>
 #### deleteChannel(channel, [callback])
 > `Channel/ID channel` - The channel to delete
 >
@@ -115,6 +121,7 @@ Makes the Client leave a specified Server.
 
 Deletes a channel if the Client has permission.
 
+<a name="method-createinvite"></a>
 #### createInvite(chanOrServer, options, [callback])
 > `Server/Channel/ID chanOrServer` - A channel or server which the invite should be generated for. If a server, this will be the #general channel.
 >
@@ -132,6 +139,7 @@ options {
 
 Creates an invite for the specified channel or server.
 
+<a name="method-sendmessage"></a>
 #### sendMessage(destination, message, [callback], [premessage])
 > `Server/Channel/Message/User/ID destination` - where the message should be sent. If a Server, the #general channel. If a message, the channel where the message was sent. If a User, the bot will send the message to the user.
 >
@@ -143,6 +151,7 @@ Creates an invite for the specified channel or server.
 
 Sends a message to the specified destination.
 
+<a name="method-updatemessage"></a>
 #### updateMessage(message, content, [callback])
 > `Message message` - a message object of the message that should be updated.
 >
@@ -150,6 +159,7 @@ Sends a message to the specified destination.
 >
 > `function callback(err, message)` - A callback containing a Message object representing the updated message, or an error if it failed.
 
+<a name="method-deletemessage"></a>
 #### deleteMessage(message, [timeout], [callback])
 > `Message message` - the message that should be deleted.
 >
@@ -159,6 +169,7 @@ Sends a message to the specified destination.
 
 Deletes a message if the bot has permissions.
 
+<a name="method-reply"></a>
 #### reply(destination, message, [callback])
 > `Message destination` - The message that the client should reply to.
 >
@@ -168,6 +179,7 @@ Deletes a message if the bot has permissions.
 
 Replies to a message. Basically identical to `sendMessage`, but it prepends `@user_who_sent_original_message, ` to the message. Useful for bots.
 
+<a name="method-setusername"></a>
 #### setUsername(newName, [callback])
 > `String newName` - The name you want the Client to be called.
 >
@@ -175,6 +187,7 @@ Replies to a message. Basically identical to `sendMessage`, but it prepends `@us
 
 Changes the username of the client.
 
+<a name="method-getchannellogs"></a>
 #### getChannelLogs(channel, [amount=500], [callback])
 > `Channel/ID channel` - The channel that logs should be retrieved from`
 >
@@ -182,6 +195,7 @@ Changes the username of the client.
 >
 > `function callback(err, logs)` - A callback containing an Array<Message> representing the logs or an error if one occurred.
 
+<a name="method-getuser"></a>
 #### getUser(key, value) : User
 > `String key` - A property of the user that will be used to get the specified user - e.g. `id` or `username`.
 >
@@ -189,6 +203,7 @@ Changes the username of the client.
 
 Gets a user based on a set of properties. E.g. `getUser("username", "John")` will return a User with the username John. If this fails, null will be returned.
 
+<a name="method-getchannel"></a>
 #### getChannel(key, value) : Channel/PMChannel
 > `String key` - A property of the channel that will be used to get the specified channel - e.g. `id` or `name`.
 >
@@ -196,6 +211,7 @@ Gets a user based on a set of properties. E.g. `getUser("username", "John")` wil
 
 Gets a channel based on a set of properties. E.g. `getChannel("id", 234523453643563)` will return a Channel with the ID 234523453643563. If a regular Channel is not found, it will try and look for a PMChannel with the specified values. If this fails, null will be returned.
 
+<a name="method-getpmchannel"></a>
 #### getPMChannel(key, value) : PMChannel
 > `String key` - A property of the channel that will be used to get the specified channel - e.g. `id` or `name`.
 >
@@ -203,6 +219,7 @@ Gets a channel based on a set of properties. E.g. `getChannel("id", 234523453643
 
 Gets a PM channel based on a set of properties. E.g. `getChannel("id", 234523453643563)` will return a Channel with the ID 234523453643563. If this fails, null will be returned.
 
+<a name="method-getserver"></a>
 #### getServer(key, value) : Server
 > `String key` - A property of the server that will be used to get the specified server - e.g. `id` or `name`.
 >
