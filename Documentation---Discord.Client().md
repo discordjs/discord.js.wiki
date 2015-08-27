@@ -21,6 +21,9 @@ The Discord Client is a class that should be instantiated when starting with dis
 * [PMChannels](#PMChannels)
 * [messages](#messages)
 
+### Methods
+* [login](#method-login)
+
 ---
 
 #### options
