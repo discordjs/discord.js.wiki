@@ -213,6 +213,8 @@ Sends a message to the specified destination.
 >
 > `function callback(err, message)` - A callback containing a Message object representing the sent file, or an error if it failed.
 
+Sends a file to the specified location
+
 <a name="method-updatemessage"></a>
 #### updateMessage(message, content, [callback])
 > `Message message` - a message object of the message that should be updated.
