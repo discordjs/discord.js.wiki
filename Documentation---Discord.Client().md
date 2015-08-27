@@ -9,23 +9,19 @@ The Discord Client is a class that should be instantiated when starting with dis
 ---
 
 ### Attributes
-| Type | Attribute |
-|---|---|
-| Object | [**`options`**](#options) |
-| Number | [**`state`**](#state) |
-| User | [**`user`**](#user) |
-| Number | [**`uptime`**](#user) |
-| Boolean | [**`ready`**](#ready) |
+* [**options**](#options)
+* [**state**](#state)
+* [**user**](#user)
+* [**uptime**](#user)
+* [**ready**](#ready)
+* [**token**](#token)
+* [**servers**](#servers)
+* [**channels**](#channels)
+* [**users**](#users)
+* [**PMChannels**](#PMChannels)
+* [**PMChannels**](#messages)
 
-[**`token`**](#token)
-
-[**`state`**](#state)
-
-[**`user`**](#uptime)
-
-
-
-### `Attributes`
+---
 
 #### options
 `Object` containing a configuration for the client. As of now, there are currently no configurable options. This should be given as a parameter when instantiating the Client (`new Discord.Client(options)`).
