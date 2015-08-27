@@ -55,6 +55,16 @@ The Discord Client is a class that should be instantiated when starting with dis
 
 ---
 
+### Events
+
+Event Name | Description
+---|---
+[debug](#event-debug) | Called whenever the API does something significant.
+[ready](#event-ready) | Called when the instantiated Client is ready.
+[disconnected](#event-disconnected) | Called when the Client was disconnected or couldn't connect.
+[error](#event-error) | Called when there is an error
+[message](#event-message) | Called when a message was related
+
 #### options
 `Object` containing a configuration for the client. As of now, there are currently no configurable options. This should be given as a parameter when instantiating the Client (`new Discord.Client(options)`).
 
