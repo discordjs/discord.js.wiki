@@ -9,17 +9,17 @@ The Discord Client is a class that should be instantiated when starting with dis
 ---
 
 ### Attributes
-* [**options**](#options)
-* [**state**](#state)
-* [**user**](#user)
-* [**uptime**](#user)
-* [**ready**](#ready)
-* [**token**](#token)
-* [**servers**](#servers)
-* [**channels**](#channels)
-* [**users**](#users)
-* [**PMChannels**](#PMChannels)
-* [**PMChannels**](#messages)
+* [options](#options)
+* [state](#state)
+* [user](#user)
+* [uptime](#user)
+* [ready](#ready)
+* [token](#token)
+* [servers](#servers)
+* [channels](#channels)
+* [users](#users)
+* [PMChannels](#PMChannels)
+* [messages](#messages)
 
 ---
 
@@ -59,6 +59,7 @@ The Discord Client is a class that should be instantiated when starting with dis
 ### `Methods`
 > Please be aware that all the following methods that take a callback can also take `.then()` and `.catch()` as described in the "things to note" section. All the methods return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) which allows you to do this.
 
+<a name="method-login"></a>
 #### login(email, password, [callback])
 >`String email` - The email used to login the client
 >
