@@ -1,3 +1,5 @@
+# Find up-to-date documentation [here](https://discordjs.readthedocs.org/en/latest/). The documentation on this wiki will no longer be update but will be here until migrated fully to RTD.
+
 ## Things to be aware of (read this first):
 
 **This documentation is not finished - it will be finished on 26/08/2016**
