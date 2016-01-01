@@ -1,3 +1,10 @@
+## 5.3.2
+> Major stability bug fixes
+
+* Opus sanity checks for voice - [commit](https://github.com/hydrabolt/discord.js/commit/0921484ef6775691f0b5fcd17623f6b08837c0a9)
+* Fix callbacks and promises in general - [commit](https://github.com/hydrabolt/discord.js/commit/21be3d3c77fc33e2d29b977ae82f07b03f7b2f9e)
+* Fixed references to items in caches when they are updated - [commit](https://github.com/hydrabolt/discord.js/commit/2000b62b36d92f10f23faada661732ffa1b50c38)
+
 ## 5.3.1
 
 * Made the API not crash when encountering users in text channels (abuse of API) - [commit](https://github.com/hydrabolt/discord.js/commit/8d0fc8e0a66064845a20d5f584191fe66d713cb0)
