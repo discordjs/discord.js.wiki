@@ -1,3 +1,13 @@
+## Add Reaction to Message
+**`PUT`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:message/reactions/%F0%9F%8D%B4/@me` Responds 204
+
+**`PUT`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:message/reactions/WaitWhat:218381977496190987/@me` Responds 204
+
+## Remove Reaction from Message
+**`DELETE`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:message/reactions/%F0%9F%8D%B4/@me` Responds 204
+
+**`DELETE`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:message/reactions/WaitWhat:218381977496190987/@me` Responds 204
+
 ## Reaction Add Event
 ```js
 { t: 'MESSAGE_REACTION_ADD',
