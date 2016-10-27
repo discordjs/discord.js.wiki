@@ -51,3 +51,17 @@
      emoji: { name: '��', id: null },
      channel_id: '345345345345' } }
 ```
+
+## Reactions as part of Message objects
+```js
+"reactions": [
+    {
+      "count": 1,
+      "me": false,
+      "emoji": {
+        "id": 218381977496190980,
+        "name": "WaitWhat"
+      }
+    }
+  ]
+```
