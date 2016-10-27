@@ -1,3 +1,24 @@
+## Get Reactors of a Message
+**`GET`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:id/reactions/%F0%9F%91%8C%F0%9F%8F%BD?limit=100`
+
+```js
+[
+[
+  {
+    "username": "David",
+    "discriminator": "1234",
+    "id": "123123123123123",
+    "avatar": "123123123123123"
+  },
+  {
+    "username": "hydrabolt",
+    "discriminator": "1234",
+    "id": "123123123123123",
+    "avatar": "123123123123123"
+  }
+]
+```
+
 ## Add Reaction to Message
 **`PUT`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:message/reactions/%F0%9F%8D%B4/@me` Responds 204
 
