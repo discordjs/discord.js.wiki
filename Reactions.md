@@ -1,4 +1,4 @@
-## Get Reactors of a Message
+## Get Users of a Reaction
 **`GET`**`https://canary.discordapp.com/api/v6/channels/:id/messages/:id/reactions/%F0%9F%91%8C%F0%9F%8F%BD?limit=100`
 
 ```js
