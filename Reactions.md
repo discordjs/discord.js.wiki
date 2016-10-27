@@ -3,7 +3,6 @@
 
 ```js
 [
-[
   {
     "username": "David",
     "discriminator": "1234",
