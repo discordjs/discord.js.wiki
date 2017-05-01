@@ -6,10 +6,10 @@ This document serves as an internal reference for things to be done when releasi
 - Make sure all the changes match semver (no breaking changes in minor, no interface changes in patch)
 
 ### During the release:
+- ***Make sure the typings are up to date***
 - Merge master to stable
 - Prepare a tag + release on GitHub and attach the changelog
 - Release a new version to NPM
-- Don't forget about the typings
 
 ### Once this is all done:
 - Make an announcement in #announcements on the discord.js server
