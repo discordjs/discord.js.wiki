@@ -1,0 +1,16 @@
+This document serves as an internal reference for things to be done when releasing a new discord.js version.
+
+### Before the release:
+- Make sure all the changes that were supposed to be in the release are in the release
+  - If releasing a major version, make sure all the deprecations were removed
+- Make sure all the changes match semver (no breaking changes in minor, no interface changes in patch)
+
+### During the release:
+- Merge master to stable
+- Prepare a tag + release on GitHub and attach the changelog
+- Release a new version to NPM
+- Don't forget about the typings
+
+### Once this is all done:
+- Make an announcement in #announcements on the discord.js server
+- Make an announcement in #js_discord-js on Discord API
