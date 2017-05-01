@@ -106,3 +106,28 @@ latest: https://github.com/hydrabolt/discord.js/commit/457b9600f2938d56460418c0e
 - Prevent reconnection loops if `client#destroy` is invoked during the `disconnect` event (c5e2ea74582c310ac97f1618b097df6efda2ef45)
 - `ClientUser#setGame` no longer displays `Playing null` on mobile devices (5605dc04e165538386edc4bd11b071aca3c114fb)
 - Fix uWs reconnect logic (edf1a3e7b44231fee3cf5ab2df0c78e35e9f48e6)
+
+## TL;DR
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>Deprecation</th><th>Reasoning</th><th>What to do</th></tr></thead><tbody>
+ <tr><td>GuildMember#hasPermissions</td><td>GuildMember#hasPermission now accepts an array of permissions so hasPermissions is redundant</td><td>Use GuildMember#hasPermission</td></tr>
+ <tr><td>TextBasedChannel#createCollector</td><td>Since we added new collector types, createCollector is too vague. We've moved this to createMessageCollector which should clear up confusion.</td><td>Use TextBasedChannel#createMessageCollector</td></tr>
+ <tr><td>TextBasedChannel#sendMessage<br />
+TextBasedChannel#sendFile<br />
+TextBasedChannel#sendFile<br />
+TextBasedChannel#sendFiles<br />
+TextBasedChannel#sendEmbed<br />
+TextBasedChannel#sendCode</td><td>There's been a lot of debate over this, but we decided to remove these methods to support a more unified `send` method. It's possible to send content, embeds and attachments in just one message — send supports this as well as each message type individually.</td>
+<td>channel.send('hi');<br />
+channel.send({ file });<br />
+channel.send({ files });<br />
+channel.send({ embed });<br />
+channel.send(content, { code: 'js' });</td></tr>
+ <tr><td>MessageCollector.on('message', ...)</td><td>As we've made new types of collectors, it's easier to just switch from 'message' to 'collect' when items are collected. It's more technically correct.</td><td>Use MessageCollector.on('collect', ...)</td></tr>
+ <tr><td>Role#hasPermissions</td><td>Role#hasPermission now also accepts an array of permissions</td><td>Use Role#hasPermission</td></tr>
+ <tr><td>EvaluatedPermissions has been deprecated</td><td>Replacing it with a Permissions class is less clunky, as of now, the Permissions class is backwards-compatible. See below for things that are deprecated</td><td>At the moment, the new Permissions class is backwards compatible so continue to use as normal.</td></tr>
+ <tr><td>EvaluatedPermissions.member</td><td>Discord.js naively supported linking a set of evaluated permissions to a member — this isn't always valid, it's very messy if anything.</td><td>We're removing this without a replacement. You'll have to change your code style if you were using this previously.</td></tr>
+ <tr><td>EvaluatedPermissions.raw</td><td>.raw isn't as intuitive as .bitfield</td><td>Use Permissions.bitfield</td></tr>
+ <tr><td>EvaluatedPermissions#hasPermissions<br />EvaluatedPermissions#hasPermission</td><td>Much clunkier than Permissions#has, which accepts both single permissions and an array of them</td><td>Use Permissions#has</td></tr>
+ <tr><td>EvalutedPermissions#missingPermissions</td><td>Much clunkier than Permissions#missing</td><td>Use Permissions#missing</td></tr>
+</tbody></table>
