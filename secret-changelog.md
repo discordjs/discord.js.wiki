@@ -1,5 +1,13 @@
 The branches have been reorganised a bit. Development is now done on the `master` branch, and the `stable` branch now houses the latest release. Additionally, the website has been moved into [its own repository](https://github.com/hydrabolt/discord.js-site).
 
+## Overview
+- Improved gateway and voice stability
+- Added Voice Broadcasts for playing the same stream to multiple channels
+- Ability to search for messages and interact with audit logs
+- Nicer errors when making bad HTTP requests (e.g. when you don't have permission to ban a user)
+- Added `User.tag` -> `username#1234`
+- We deprecated some stuff, see below
+
 <!--
 latest: https://github.com/hydrabolt/discord.js/commit/457b9600f2938d56460418c0eb0d0d6d23b79ffe
 -->
@@ -33,7 +41,7 @@ latest: https://github.com/hydrabolt/discord.js/commit/457b9600f2938d56460418c0e
 - More GroupDM features (4c9d8d6cd778ce02e1e817c91d1056f817f33e24)
 - TypeDef for GuildMemberEditData (01d8d32ea936f37821cef7bad623770d87f1b540)
 - `Collection#clone` (25bb602d5a2bfeb249f917d854ff2fc78dbef78a)
-- `GuildMember#colorRole`, `GuildMember#displayColor`, `GuildMember#displayHexColor`, and GuildMember#hoistRole` (e7b0afbd1f58c14b1a54d39396f270613e90c35d)
+- `GuildMember#colorRole`, `GuildMember#displayColor`, `GuildMember#displayHexColor`, and `GuildMember#hoistRole` (e7b0afbd1f58c14b1a54d39396f270613e90c35d)
 - Support for sending multiple files in the same message (a82d9f1fbb28169c002d9509d0ffeb94db2ca1a2)
 - `TextBasedChannel#ackMessage` (94062d19dd1c4b10af1177bc6b574e6c6148a8ea)
 - Allow `fetchMessage` to work for non-bot accounts (64ce829ab2705e987beb72a9823d31b981775d73)
@@ -107,7 +115,7 @@ latest: https://github.com/hydrabolt/discord.js/commit/457b9600f2938d56460418c0e
 - `ClientUser#setGame` no longer displays `Playing null` on mobile devices (5605dc04e165538386edc4bd11b071aca3c114fb)
 - Fix uWs reconnect logic (edf1a3e7b44231fee3cf5ab2df0c78e35e9f48e6)
 
-## TL;DR
+## Deprecations
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>Deprecation</th><th>Reasoning</th><th>What to do</th></tr></thead><tbody>
  <tr><td>GuildMember#hasPermissions</td><td>GuildMember#hasPermission now accepts an array of permissions so hasPermissions is redundant</td><td>Use GuildMember#hasPermission</td></tr>
