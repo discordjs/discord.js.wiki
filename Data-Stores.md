@@ -22,5 +22,3 @@ Basically, we're moving methods relevant to specific datastores to the datastore
 - `emoji.addRestrictedRole`/`emoji.addRestrictedRoles` -> [`emoji.roles.add`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=add)
 - `emoji.removeRestrictedRole`/`emoji.removeRestrictedRoles` -> [`emoji.roles.remove`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=remove)
 - [`emoji.roles.set`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=set) added
-
-Additionally, all of the plural counterparts of the original methods are accepted in their new methods - so they take both singular items and an array of inputs.
