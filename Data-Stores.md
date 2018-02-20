@@ -23,3 +23,4 @@ Basically, we're moving methods relevant to specific datastores to the datastore
 | `message.clearReactions`  | [`message.reactions.removeAll`](https://discord.js.org/#/docs/main/master/class/ReactionStore?scrollTo=removeAll)  |
 | `emoji.addRestrictedRole`/`emoji.addRestrictedRoles` | [`emoji.roles.add`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=add) |
 | `emoji.removeRestrictedRole`/`emoji.removeRestrictedRoles`  | [`emoji.roles.remove`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=remove)     |
+| N/A | [`emoji.roles.set`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=set)|
