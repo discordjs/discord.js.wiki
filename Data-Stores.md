@@ -6,7 +6,7 @@ Basically, we're moving methods relevant to specific datastores to the datastore
 
 - `client.user.createGuild` -> `client.guilds.create`
 - `client.fetchUser` -> `client.users.fetch`
-- `channel.fetchMessage`/`channel.fetchMessage` -> `channel.messages.fetch`
+- `channel.fetchMessage`/`channel.fetchMessages` -> `channel.messages.fetch`
 - `guild.createChannel` -> `guild.channels.create`
 - `guild.fetchMember`/`guild.fetchMembers` -> `guild.members.fetch`
 - `guild.createRole` -> `guild.roles.create`
