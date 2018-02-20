@@ -4,7 +4,23 @@ After having rewritten a lot of state for discord.js, it seems a lot of people a
 
 Basically, we're moving methods relevant to specific datastores to the datastores themselves, e.g. `client.fetchUser` moves to `client.users.fetch` - here are all the changes:
 
-- `client.user.createGuild` -> [`client.guilds.create`](https://discord.js.org/#/docs/main/master/class/GuildStore?scrollTo=create)
+| Original Method | What to Use Instead |
+| :------------: |:-------------:|
+| `client.user.createGuild`       | [`client.guilds.create`](https://discord.js.org/#/docs/main/master/class/GuildStore?scrollTo=create) |
+| col 2 is       | centered      |
+| zebra stripes  | are neat      |
+| col 2 is       | centered      |
+| zebra stripes  | are neat      |
+| col 2 is       | centered      |
+| zebra stripes  | are neat      |
+| col 2 is       | centered      |
+| zebra stripes  | are neat      |
+| col 2 is       | centered      |
+| zebra stripes  | are neat      |
+| col 2 is       | centered      |
+| zebra stripes  | are neat      |
+
+-  -> 
 - `client.fetchUser` -> [`client.users.fetch`](https://discord.js.org/#/docs/main/master/class/UserStore?scrollTo=fetch)
 - `channel.fetchMessage`/`channel.fetchMessages` -> [`channel.messages.fetch`](https://discord.js.org/#/docs/main/master/class/MessageStore?scrollTo=fetch)
 - `guild.createChannel` -> [`guild.channels.create`](https://discord.js.org/#/docs/main/master/class/GuildChannelStore?scrollTo=create)
