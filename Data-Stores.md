@@ -20,6 +20,7 @@ Basically, we're moving methods relevant to specific datastores to the datastore
 | `member.setRoles`  | [`member.roles.set`](https://discord.js.org/#/docs/main/master/class/GuildMemberRoleStore?scrollTo=set) |
 | `guild.createEmoji`  | [`guild.emojis.create`](https://discord.js.org/#/docs/main/master/class/GuildEmojiStore?scrollTo=create)   |
 | `messageReaction.remove`  | [`message.reaction.users.remove`](https://discord.js.org/#/docs/main/master/class/ReactionUserStore?scrollTo=remove) |
+|`messageReaction.fetchUsers`|[`messageReaction.users.fetch`](https://discord.js.org/#/docs/main/master/class/ReactionUserStore?scrollTo=fetch)|
 | `message.clearReactions`  | [`message.reactions.removeAll`](https://discord.js.org/#/docs/main/master/class/ReactionStore?scrollTo=removeAll)  |
 | `emoji.addRestrictedRole`/`emoji.addRestrictedRoles` | [`emoji.roles.add`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=add) |
 | `emoji.removeRestrictedRole`/`emoji.removeRestrictedRoles`  | [`emoji.roles.remove`](https://discord.js.org/#/docs/main/master/class/GuildEmojiRoleStore?scrollTo=remove)     |
