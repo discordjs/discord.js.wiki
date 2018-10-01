@@ -11,7 +11,6 @@ This document serves as an internal reference for things to be done when releasi
 - Update `package.json` version
 - Merge master to stable
 - Prepare a tag + release on GitHub and attach the changelog
-- ***INIT THE F SUBMODULES***
 - Release a new version to NPM
 
 ### Once this is all done:
