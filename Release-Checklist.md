@@ -5,6 +5,7 @@ This document serves as an internal reference for things to be done when releasi
   - If releasing a major version, make sure all the deprecations were removed
 - Make sure all the changes match semver (no breaking changes in minor, no interface changes in patch)
 - Make sure all non-stable notes and links in the readme and documenation are either updated or removed (for example `npm i discordjs/discord.js` -> `npm i discord.js`)
+- Make sure necessary edits and additions were done in `/docs/general/{Updating.md, Welcome.md}`
 
 ### During the release:
 - ***Make sure the typings are up to date***
